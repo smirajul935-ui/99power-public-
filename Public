@@ -1,4 +1,4 @@
 {
-  "redirect": true,
+  "redirect": false,
   "link": "https://example.com"
 }
